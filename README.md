@@ -20,6 +20,7 @@ A curated list of awesome interactive / [explorable explanations](http://worrydr
 - [Lights and Shadows](https://ciechanow.ski/lights-and-shadows/) by **Bartosz Ciechanowski** ([ciechanow.ski](https://ciechanow.ski/archives/))
 - [Linear Regression](https://mlu-explain.github.io/linear-regression/) by **Jared Wilber**
 - [Load Balancing](https://samwho.dev/load-balancing/) by **Sam Rose** ([samwho.dev](https://samwho.dev/))
+- [Logistic Map](https://teachyourselfsystems.com/examples/logistic-map) by **Andrei Savu** ([Teach Yourself Systems](https://teachyourselfsystems.com))
 - [Mechanical Watch](https://ciechanow.ski/mechanical-watch/) by **Bartosz Ciechanowski** ([ciechanow.ski](https://ciechanow.ski/archives/))
 - [Memory Allocation](https://samwho.dev/memory-allocation/) by **Sam Rose** ([samwho.dev](https://samwho.dev/))
 - [Naval Architecture](https://ciechanow.ski/naval-architecture/) by **Bartosz Ciechanowski** ([ciechanow.ski](https://ciechanow.ski/archives/))
